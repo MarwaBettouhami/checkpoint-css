@@ -1,0 +1,24 @@
+h1{
+    text-align: center;    
+    color: white;}
+p{position: absolute;
+top: 200px;
+left: 20;}
+ul{color: white;
+text-align: center;
+list-style: none;
+font-size: 18px;}
+
+h2{
+    text-align: center;
+    color: white;
+}
+
+body{
+background-color: #282898;
+}
+
+img{
+    transform: rotate(-25grad);text-align: center;
+}
+h3{z-index: 100PX;}
